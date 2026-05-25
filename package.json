@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-excel-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:debug": "set HEADLESS=false&& node index.js",
+    "test:sheet": "node sheet-test.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "google-auth-library": "^10.6.2",
+    "google-spreadsheet": "^5.2.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "github:DouglasReisofc/whatsapp-web.js#fix/events-ready-messages"
+  }
+}
